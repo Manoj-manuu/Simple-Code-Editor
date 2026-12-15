@@ -25,3 +25,7 @@ A browser-based code editor for writing and testing HTML, CSS, and JavaScript.
 - `index.html` – Editor structure.
 - `stylee.css` – Styling and layout.
 - `script.js` – Code execution and error handling.
+
+## Application Screenshot
+
+![Simple Code Editor](screenshot/code-editor-demo.png)
